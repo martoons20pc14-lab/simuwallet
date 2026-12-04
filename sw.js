@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "simuwallet-v1";
+const CACHE_NAME = "simuwallet-v2";
 
 const ARCHIVOS = [
   "./",
