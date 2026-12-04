@@ -91,82 +91,6 @@ body {
   }
 }
 
-/* Barra de estado Android simulada */
-.status-bar {
-  background: var(--nequi-deep);
-  color: #ffffff;
-  padding: 8px 18px 6px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  font-size: 12px;
-  font-weight: 600;
-  flex-shrink: 0;
-}
-
-.status-left, .status-right {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.sim-badge-mini {
-  background: var(--nequi-magenta);
-  color: #fff;
-  font-size: 9px;
-  padding: 2px 6px;
-  border-radius: 999px;
-  letter-spacing: 0.5px;
-}
-
-.signal-bars {
-  display: inline-flex;
-  align-items: flex-end;
-  gap: 2px;
-  height: 10px;
-}
-.signal-bars i {
-  width: 2.5px;
-  background: #fff;
-  display: block;
-  border-radius: 1px;
-}
-.signal-bars i:nth-child(1) { height: 4px; }
-.signal-bars i:nth-child(2) { height: 6px; }
-.signal-bars i:nth-child(3) { height: 8px; }
-.signal-bars i:nth-child(4) { height: 10px; }
-
-.wifi-icon {
-  font-size: 10px;
-  opacity: 0.9;
-}
-
-.battery-indicator {
-  width: 20px;
-  height: 10px;
-  border: 1.5px solid #fff;
-  border-radius: 3px;
-  padding: 1px;
-  position: relative;
-}
-.battery-indicator::after {
-  content: '';
-  position: absolute;
-  right: -3.5px;
-  top: 2px;
-  width: 2px;
-  height: 4px;
-  background: #fff;
-  border-radius: 0 1px 1px 0;
-}
-.battery-level {
-  display: block;
-  width: 82%;
-  height: 100%;
-  background: #34d399;
-  border-radius: 1px;
-}
-
 /* Banner permanente de simulación */
 .simulation-banner {
   background: linear-gradient(90deg, var(--nequi-magenta), #8d0066);
@@ -183,7 +107,7 @@ body {
 /* Toast / Notificación interna */
 .in-app-toast {
   position: absolute;
-  top: 64px;
+  top: 38px;
   left: 14px;
   right: 14px;
   background: var(--nequi-deep);
