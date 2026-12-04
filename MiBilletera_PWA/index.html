@@ -5,33 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>SIMULADOR Billetera Digital - Entorno Ficticio</title>
   <link rel="stylesheet" href="styles.css" />
-
-<link rel="manifest" href="manifest.webmanifest" />
-<meta name="theme-color" content="#5b2be0" />
-<link rel="icon" href="icons/icon-192.png" />
-
 </head>
 <body>
   <!-- Contenedor principal tipo dispositivo móvil Android -->
   <div class="device-wrapper">
     <div class="phone-frame" id="appFrame">
-      <!-- Barra de estado simulada Android -->
-      <header class="status-bar" aria-label="Barra de estado simulada">
-        <div class="status-left">
-          <span id="simClock">07:36</span>
-          <span class="sim-badge-mini">SIMULADOR</span>
-        </div>
-        <div class="status-right">
-          <span class="signal-bars" title="Señal simulada">
-            <i></i><i></i><i></i><i></i>
-          </span>
-          <span class="wifi-icon" title="WiFi simulado">WiFi</span>
-          <span class="battery-indicator" title="Batería simulada">
-            <span class="battery-level"></span>
-          </span>
-        </div>
-      </header>
-
       <!-- Banner permanente obligatorio de simulación -->
       <div class="simulation-banner" role="status">
         <span>⚠️ SIMULACIÓN - DINERO FICTICIO | SIN CONEXIÓN BANCARIA REAL</span>
@@ -683,15 +661,4 @@
 
   <script src="script.js"></script>
 </body>
-
-<script>
-  if ("serviceWorker" in navigator) {
-    window.addEventListener("load", () => {
-      navigator.serviceWorker.register("./sw.js")
-        .then(() => console.log("SIMUWALLET: Service Worker activado"))
-        .catch((error) => console.error("Error al activar PWA:", error));
-    });
-  }
-</script>
-
 </html>
